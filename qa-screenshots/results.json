@@ -1,0 +1,407 @@
+[
+  {
+    "name": "mobile: splash loads with event + mini city",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: tutorial shows on first visit",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: tutorial completes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: fits viewport without scrolling",
+    "ok": true,
+    "detail": "{\"scrollH\":844,\"h\":844,\"boardBottom\":657.125,\"actionsTop\":770,\"actionsBottom\":834,\"boardW\":366}"
+  },
+  {
+    "name": "mobile: board does not overlap action bar",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: board is a usable size",
+    "ok": true,
+    "detail": "366px"
+  },
+  {
+    "name": "mobile: lock disabled before 3 crews",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: live score updates as crews are placed",
+    "ok": true,
+    "detail": "live=25"
+  },
+  {
+    "name": "mobile: 4th crew rejected with feedback",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: tapping a crew recalls it",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: server score matches live preview",
+    "ok": true,
+    "detail": "result=25 live=25"
+  },
+  {
+    "name": "mobile: buildable lots highlighted",
+    "ok": true,
+    "detail": "29 lots"
+  },
+  {
+    "name": "mobile: building placed on shared map",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: progress persists across reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: streak shows 1 after first day",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: tutorial not repeated",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: share posts result",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: leaderboard lists player",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: practice mode works (unscored)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: second player sees first player's building",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: community shield accumulates across players",
+    "ok": true,
+    "detail": "76 -> 101"
+  },
+  {
+    "name": "mobile: next day resolves yesterday (report shown)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: next day has a fresh dispatch",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: streak increments on consecutive day",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: logged-out users get a login button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: network error shows retry",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile: no uncaught JS errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: splash loads with event + mini city",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: tutorial shows on first visit",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: tutorial completes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: fits viewport without scrolling",
+    "ok": true,
+    "detail": "{\"scrollH\":800,\"h\":800,\"boardBottom\":676,\"actionsTop\":726,\"actionsBottom\":790,\"boardW\":447.75}"
+  },
+  {
+    "name": "desktop: board does not overlap action bar",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: board is a usable size",
+    "ok": true,
+    "detail": "448px"
+  },
+  {
+    "name": "desktop: lock disabled before 3 crews",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: live score updates as crews are placed",
+    "ok": true,
+    "detail": "live=25"
+  },
+  {
+    "name": "desktop: 4th crew rejected with feedback",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: tapping a crew recalls it",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: server score matches live preview",
+    "ok": true,
+    "detail": "result=25 live=25"
+  },
+  {
+    "name": "desktop: buildable lots highlighted",
+    "ok": true,
+    "detail": "29 lots"
+  },
+  {
+    "name": "desktop: building placed on shared map",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: progress persists across reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: streak shows 1 after first day",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: tutorial not repeated",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: share posts result",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: leaderboard lists player",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: practice mode works (unscored)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: second player sees first player's building",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: community shield accumulates across players",
+    "ok": true,
+    "detail": "76 -> 101"
+  },
+  {
+    "name": "desktop: next day resolves yesterday (report shown)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: next day has a fresh dispatch",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: streak increments on consecutive day",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: logged-out users get a login button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: network error shows retry",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop: no uncaught JS errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: splash loads with event + mini city",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: tutorial shows on first visit",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: tutorial completes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: fits viewport without scrolling",
+    "ok": true,
+    "detail": "{\"scrollH\":640,\"h\":640,\"boardBottom\":520,\"actionsTop\":566,\"actionsBottom\":630,\"boardW\":304}"
+  },
+  {
+    "name": "small: board does not overlap action bar",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: board is a usable size",
+    "ok": true,
+    "detail": "304px"
+  },
+  {
+    "name": "small: lock disabled before 3 crews",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: live score updates as crews are placed",
+    "ok": true,
+    "detail": "live=25"
+  },
+  {
+    "name": "small: 4th crew rejected with feedback",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: tapping a crew recalls it",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: server score matches live preview",
+    "ok": true,
+    "detail": "result=25 live=25"
+  },
+  {
+    "name": "small: buildable lots highlighted",
+    "ok": true,
+    "detail": "29 lots"
+  },
+  {
+    "name": "small: building placed on shared map",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: progress persists across reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: streak shows 1 after first day",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: tutorial not repeated",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: share posts result",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: leaderboard lists player",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: practice mode works (unscored)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: second player sees first player's building",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: community shield accumulates across players",
+    "ok": true,
+    "detail": "76 -> 101"
+  },
+  {
+    "name": "small: next day resolves yesterday (report shown)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: next day has a fresh dispatch",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: streak increments on consecutive day",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: logged-out users get a login button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: network error shows retry",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "small: no uncaught JS errors",
+    "ok": true,
+    "detail": ""
+  }
+]

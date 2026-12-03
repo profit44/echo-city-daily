@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+dist/
+demo-dist/
+.env
+.env.*
+!.env.example
+.devvit/
+*.token
+*.pem
+npm-debug.log*
+yarn-error.log*
+.idea/
+.vscode/*.code-workspace
+coverage/
+*.tsbuildinfo
